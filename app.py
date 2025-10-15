@@ -1235,7 +1235,7 @@ class ServiceApp:
                     elif name == 'FINNIFTY':
                         dict_1 = {'FINNIFTY': sorted_exp[0]}
                         for_table.append(dict_1)
-                    else:
+                    elif name == 'MIDCPNIFTY':
                         new_exp = sorted_exp[0]
                         dict_1 = {'MIDCPNIFTY': new_exp}
                         for_table.append(dict_1)
@@ -1251,7 +1251,7 @@ class ServiceApp:
                             symbol1 = 'BANKNIFTY'
                         elif symbol.startswith('FIN'):
                             symbol1 = 'FINNIFTY'
-                        else:
+                        elif symbol.startswith('MID'):
                             symbol1 = 'MIDCPNIFTY'
                         # # logger.info(f'\n changed key is {symbol1} and value is {expiry}')
                         list_dict_resp = DBHandler.get_straddle_minima_table(symbol1, expiry)

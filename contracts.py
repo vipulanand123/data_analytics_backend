@@ -233,3 +233,5 @@ def entity_expiry():
     req = sym_df.groupby(['symbol']).agg({'expiry': set})
     req['expiry'] = req['expiry'].apply(list)
     return req.to_dict('index')
+
+a,token,b = get_req_contracts()
